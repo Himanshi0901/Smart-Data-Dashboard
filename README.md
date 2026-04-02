@@ -1,6 +1,6 @@
-# 📊 Smart Data Analytics System
+#  Smart Data Analytics System
 
-## 📌 Overview
+##  Overview
 
 The Smart Data Analytics System is a web-based application built using **Flask (Python)** that allows users to upload CSV datasets, process them, and visualize insights through an interactive dashboard.
 
@@ -8,41 +8,41 @@ This project demonstrates the use of advanced Python concepts along with modern 
 
 ---
 
-## 🚀 Features
+##  Features
 
-* 🔐 User Authentication (Login & Signup)
-* 📁 Upload CSV Dataset
-* ✅ Input Validation using Regular Expressions
-* ⚙️ Data Processing using:
+*  User Authentication (Login & Signup)
+*  Upload CSV Dataset
+*  Input Validation using Regular Expressions
+*  Data Processing using:
 
   * Multithreading
   * Multiprocessing
-* 📊 Interactive Dashboard:
+*  Interactive Dashboard:
 
   * KPI Cards (Rows, Columns, Sum)
   * Bar Chart
   * Line Chart
-* 💾 Download Processed Data (JSON)
-* 🔄 Upload Multiple Datasets
-* 🎨 Clean and Responsive UI
+*  Download Processed Data (JSON)
+*  Upload Multiple Datasets
+*  Clean and Responsive UI
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
-### 🔹 Backend
+###  Backend
 
 * Python (Flask)
 * Pandas
 * NumPy
 
-### 🔹 Frontend
+###  Frontend
 
 * HTML
 * CSS
 * Chart.js
 
-### 🔹 Other Concepts
+###  Other Concepts
 
 * Regular Expressions (Regex)
 * JSON Serialization
@@ -51,7 +51,7 @@ This project demonstrates the use of advanced Python concepts along with modern 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 smart_data_system/
 
@@ -88,30 +88,30 @@ smart_data_system/
 
 ---
 
-## ▶️ How to Run the Project
+##  How to Run the Project
 
-### 1️⃣ Install Dependencies
+### 1️ Install Dependencies
 
 pip install -r requirements.txt
 
-### 2️⃣ Run the Application
+### 2️ Run the Application
 
 python app.py
 
-### 3️⃣ Open in Browser
+### 3️ Open in Browser
 
 http://127.0.0.1:5000/
 
 ---
 
-## 🔐 Default Login Credentials
+##  Default Login Credentials
 
 Email: [admin@gmail.com](mailto:admin@gmail.com)
 Password: Admin123
 
 ---
 
-## 📊 How It Works
+##  How It Works
 
 1. User logs in or signs up
 2. Uploads a CSV dataset
@@ -121,7 +121,7 @@ Password: Admin123
 
 ---
 
-## 🧠 Concepts Implemented
+##  Concepts Implemented
 
 * Iterators and Generators
 * Decorators and Closures
@@ -134,7 +134,7 @@ Password: Admin123
 
 ---
 
-## 🎯 Future Improvements
+##  Future Improvements
 
 * Database integration (MySQL/MongoDB)
 * User profile management
@@ -143,18 +143,26 @@ Password: Admin123
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
-(Add your project screenshots here)
+<img width="1365" height="629" alt="Screenshot 2026-04-02 085109" src="https://github.com/user-attachments/assets/7cf3d33f-7a1e-45ec-8995-fc46d49052c2" />
+<img width="1353" height="630" alt="Screenshot 2026-04-02 085201" src="https://github.com/user-attachments/assets/eba8eb8e-64db-4b2e-bb0f-94d2b36d0604" />
+<img width="1361" height="633" alt="Screenshot 2026-04-02 085243" src="https://github.com/user-attachments/assets/8d9069d2-e958-4d3e-8b32-b781ba198290" />
+<img width="1364" height="622" alt="Screenshot 2026-04-02 085300" src="https://github.com/user-attachments/assets/68461d18-2205-4705-b852-2cc2f4781615" />
+
+
+
+
+
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
-Developed as part of academic project submission.
+Developed as part of internship project submission.
 
 ---
 
-## 📌 Conclusion
+##  Conclusion
 
 This project demonstrates how advanced Python concepts can be combined with web technologies to build a scalable and user-friendly data analytics system.
